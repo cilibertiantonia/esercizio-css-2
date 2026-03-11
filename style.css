@@ -1,0 +1,73 @@
+*{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+h2 {
+     font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+    color: #513a08;
+}
+
+h3{
+    color: rgb(163, 128, 14)}
+
+nav{
+    background-image:url(./media/img5.jpg);
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body{
+    background-color: beige;
+}
+
+.mouse:hover{
+    background-color: rgb(243, 243, 27);
+}
+
+.flexbox{
+    display: flex;
+    justify-content: center;
+}
+
+.contenitore{
+    width: 60%;
+    
+}
+
+.artimg{
+    width: 300px;
+}
+
+aside{
+    background-color: rgb(249, 249, 6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.lista {
+    display: flex;
+    list-style-type: none; 
+}
+
+.elemli:hover{
+    border-bottom: 2px solid rgb(249, 249, 6);  
+    
+}
+
+.elemli{ 
+    color: rgb(236, 226, 34);
+    text-decoration: none;
+    margin-right: 20px;
+}
