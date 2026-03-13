@@ -31,6 +31,17 @@ body{
     background-color: beige;
 }
 
+.mouse{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    width: 100vh;
+}
+.mouse a{
+    padding: 20px;
+}
+
 .mouse:hover{
     background-color: rgb(243, 243, 27);
 }
@@ -54,6 +65,7 @@ aside{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 40%;
     
 }
 .lista {
@@ -71,3 +83,13 @@ aside{
     text-decoration: none;
     margin-right: 20px;
 }
+.Freccia{
+    width: 50px;
+}
+.su{
+   position: fixed;    
+   bottom: 20px;
+   left: 95%;
+    z-index: 9999;
+}
+
